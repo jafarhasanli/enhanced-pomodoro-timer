@@ -1,0 +1,6 @@
+matplotlib
+pandas
+plyer
+numpy
+pytest
+pytest-cov
